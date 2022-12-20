@@ -12,6 +12,8 @@
 * Users logged in can update the name of the group 
 * The owner of the group may choose to delete a member
 * The owner of the group may choose to delete the entire group
+* All users can view profits made by other members in the group
+  * A leaderboard will be displayed to show order of profits in descending order
 
 ## Watchlist
 
