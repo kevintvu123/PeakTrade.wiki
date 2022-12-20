@@ -25,6 +25,7 @@
 ## Feature 4: Stock Information
 
 * Users can view historic and current information of a stock by navigating through a search bar
+* Clicking on a specific stock will bring the user to the detail page of the stock
 
 ## Bonus Feature: Stock News
 
