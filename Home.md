@@ -1,3 +1,3 @@
 Welcome to the PeakTrade wiki!
 
-PeakTrade is a clone of the popular investing application, Robinhood, that allows users to purchase and sell shares of stocks. PeakTrade also displays a leaderboard system that allows for friendly competition among all users and groups of friends. 
+PeakTrade is a clone of the popular investing application, Robinhood, that allows users to purchase and sell shares of stocks. PeakTrade also implements a leaderboard system that allows for friendly competition among all users and groups of friends. 
