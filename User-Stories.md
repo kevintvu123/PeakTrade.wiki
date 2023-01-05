@@ -30,18 +30,18 @@
 * Updating Portfolio
   * As a logged-in user, I can buy and sell stocks from the stock's detail page that will update my portfolio 
 * Delete Portfolio
-  * As a logged-in user, I can sell all shares of stocks that I own which will result in my portfolio valuation being $0
+  * As a logged-in user, I can sell all shares of stocks
 
 ### Feature 2: Groups
 
 * Viewing Groups
-  * As a logged-in user, I can access a Groups tab using the top navbar
+  * As a logged-in user, I can access a Groups tab displayed on homepage
     * When I click on "Groups", I can view all groups that I own or am a member of
-    * When I click on a specific group, I can view all other members and a leaderboard displaying user profits in the group
+    * When I click on a specific group, I can view all other members
 * Create Group
   * As a logged-in user, I can create a group using a plus button that allows me to put in a group name
 * Update Group
-  * As a logged-in user and an owner of a group, I can access the group page and delete members or change the name of the group
+  * As a logged-in user and an owner of a group, I can change the name of the group
 * Delete Group
-  * As a logged-in user and an owner of a group, I can click on a group settings gear and delete the entire group
+  * As a logged-in user and an owner of a group, I can delete the entire group
 
