@@ -4,7 +4,6 @@
 * Users logged in can view all shares of stock that they have purchased
 * Users logged in can buy extra stock or sell some of their stock which will update
 * Users logged in can sell all stocks
-* Users will be able to see all transactions that have been made
 
 ## Feature 2: Groups
 
